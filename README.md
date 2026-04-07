@@ -1,1 +1,1 @@
-# Репозиторий лабораторных работ курса "OTUS_NetworkEngineer_Basic_Labs"
+# Репозиторий лабораторных работ курса "otus_networkengineer_basic_labs"
